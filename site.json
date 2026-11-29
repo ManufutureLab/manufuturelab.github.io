@@ -1,20 +1,21 @@
 {
-  "hero_badge": "NUST PNEC Research Group",
   "hero_title": "Advancing Smart Manufacturing, Additive Processes & Digital Twins",
   "hero_text": "Manufuture Lab bridges mechanical engineering, advanced manufacturing and AI-driven diagnostics. We turn real machine data into practical solutions and train the next generation of engineers.",
-  "about": "Manufuture Lab is a research group at NUST PNEC, Karachi, led by Dr. Abbas Hussain. [Write 2-3 sentences about the lab's mission and focus.]",
-  "about2": "[Write 2-3 sentences about what students and collaborators work on, equipment, and industry partners.]",
+  "about": "Manufuture Lab is a research group at NUST PNEC, focuses on research and providing services on Additive Manufacturing processes and CNC machining led by Dr. Abbas Hussain.",
+  "about2": "industry partners, other info",
   "pi_name": "Dr. Abbas Hussain",
-  "pi_title": "Principal Investigator",
-  "pi_position": "[e.g. Assistant Professor, Mechanical Engineering, NUST PNEC]",
-  "pi_bio": "[Short academic bio: education, research interests, teaching, awards. 3-4 sentences.]",
-  "pi_photo": "",
-  "education": ["(Year) Ph.D. [Field], [University, Country]", "(Year) M.S. [Field], [University, Country]", "(Year) B.S. [Field], [University, Country]"],
+  "pi_title": "Principal Researcher",
+  "pi_position": "Assistant Professor, Mechanical Engineering, NUST PNEC",
+  "pi_bio": "education, research interests, teaching, awards. ",
+  "pi_photo": "/images/Screenshot 2026-04-19 163500-1.png",
+  "education": [
+    "(Year) Ph.D. [Field], [University, Country]",
+    "(Year) M.S. [Field], [University, Country]",
+    "(Year) B.S. [Field], [University, Country]"
+  ],
   "email": "abbas.hussain@pnec.nust.edu.pk",
   "scholar": "https://scholar.google.com/",
   "linkedin": "https://www.linkedin.com/",
-  "cv": "",
   "form": "https://forms.gle/YOUR-FORM-ID",
-  "location": "Manufuture Lab, Dept. of Mechanical Engineering, NUST PNEC, Karachi, Pakistan",
-  "hours": "[e.g. Mon to Thu, 10:00 am to 12:00 pm, or by appointment]"
+  "location": "Manufuture Lab, NUST PNEC, Karachi, Pakistan"
 }
