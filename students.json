@@ -1,6 +1,26 @@
 [
-  {"name": "Student Name", "photo": "", "role": "Researcher", "details": "B.E. Mechanical Engineering, NUST PNEC, Graduation 2027", "project": "Tool-wear prediction with machine learning"},
-  {"name": "Student Name", "photo": "", "role": "Researcher", "details": "B.E. Mechanical Engineering, NUST PNEC, Graduation 2027", "project": "3D printing process optimization"},
-  {"name": "Student Name", "photo": "", "role": "FYP Student", "details": "B.E. Mechanical Engineering, NUST PNEC, Graduation 2027", "project": "Digital twin of a CNC mill"},
-  {"name": "Student Name", "photo": "", "role": "Intern", "details": "B.E. Mechanical Engineering, NUST PNEC, Graduation 2028", "project": "CAD/CAM toolpath simulation"}
+  {
+    "name": "Sohaib",
+    "role": "Intern",
+    "details": "8B.E. Mechanical Engineering, NUST PNEC, Graduation 2028",
+    "project": "Tool-wear prediction with machine learning"
+  },
+  {
+    "name": "Hafsan",
+    "role": "Intern",
+    "details": "B.E. Mechanical Engineering, NUST PNEC, Graduation 2028",
+    "project": "3D printing process optimization"
+  },
+  {
+    "name": "Student Name",
+    "role": "FYP Student",
+    "details": "B.E. Mechanical Engineering, NUST PNEC, Graduation 2027",
+    "project": "Digital twin of a CNC mill"
+  },
+  {
+    "name": "Student Name",
+    "role": "Intern",
+    "details": "B.E. Mechanical Engineering, NUST PNEC, Graduation 2028",
+    "project": "CAD/CAM toolpath simulation"
+  }
 ]
