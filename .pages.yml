@@ -1,12 +1,12 @@
 # Pages CMS configuration: defines the edit forms (do not edit unless adding a new field)
 media:
-  input: assets/img
-  output: /assets/img
+  input: images
+  output: /images
 content:
   - name: site
     label: Lab info, home page & contact
     type: file
-    path: content/site.json
+    path: site.json
     format: json
     fields:
       - {name: hero_badge, label: Hero badge, type: string}
@@ -30,7 +30,7 @@ content:
   - name: news
     label: News
     type: file
-    path: content/news.json
+    path: news.json
     format: json
     list: true
     fields:
@@ -39,7 +39,7 @@ content:
   - name: research
     label: Research areas
     type: file
-    path: content/research.json
+    path: research.json
     format: json
     list: true
     fields:
@@ -61,7 +61,7 @@ content:
   - name: facilities
     label: Facilities & equipment
     type: file
-    path: content/facilities.json
+    path: facilities.json
     format: json
     list: true
     fields:
@@ -71,7 +71,7 @@ content:
   - name: students
     label: People - students & interns
     type: file
-    path: content/students.json
+    path: students.json
     format: json
     list: true
     fields:
@@ -87,7 +87,7 @@ content:
   - name: alumni
     label: People - alumni
     type: file
-    path: content/alumni.json
+    path: alumni.json
     format: json
     list: true
     fields:
@@ -97,7 +97,7 @@ content:
   - name: publications
     label: Publications & projects
     type: file
-    path: content/publications.json
+    path: publications.json
     format: json
     list: true
     fields:

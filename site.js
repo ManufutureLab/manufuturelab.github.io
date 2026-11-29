@@ -6,10 +6,10 @@ const NAV=[['Home','index.html'],['Research','research.html'],['Facilities','res
 const esc=s=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 const ph=(src,t,w,h)=>src||`https://placehold.co/${w}x${h}/E2E8F0/475569?text=${encodeURIComponent(t||'Photo')}`;
 const doi=d=>/^https?:/.test(d)?d:'https://doi.org/'+d;
-const get=n=>fetch('content/'+n+'.json',{cache:'no-cache'}).then(r=>{if(!r.ok)throw new Error(n);return r.json()});
+const get=n=>fetch(n+'.json',{cache:'no-cache'}).then(r=>{if(!r.ok)throw new Error(n);return r.json()});
 const TYPES={journal:'Journal',conference:'Conference',student:'Student Project'};
 
-/* How each list is drawn (layout lives here; the words live in /content/*.json) */
+/* How each list is drawn (layout lives here; the words live in the .json files) */
 const R={
   news:l=>l.map(n=>`<li class="card flex gap-4 p-4"><span class="tag h-fit shrink-0">${esc(n.date)}</span><span>${esc(n.text)}</span></li>`).join(''),
   education:l=>(l||[]).map(e=>`<li>${esc(e)}</li>`).join(''),
