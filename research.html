@@ -4,59 +4,11 @@
 <script src="https://cdn.tailwindcss.com/3.4.17"></script>
 <script src="https://cdn.jsdelivr.net/npm/lucide@0.469.0/dist/umd/lucide.min.js"></script>
 <script src="assets/site.js"></script>
-<link rel="stylesheet" href="assets/style.css">
-</head>
-<body class="bg-white font-sans text-slate-600 antialiased">
-<header id="site-header"></header>
-<main>
-<section class="wrap">
-  <p class="eyebrow">Research</p><h2 class="h2">Research Areas</h2>
-  <p class="mt-4 max-w-3xl">Manufuture Lab applies mechanical engineering, data and computational methods to modern manufacturing. Our work spans the following connected areas.</p>
-
-  <!-- ===== EDIT RESEARCH AREAS: copy one <article> block to add an area.
-       Swap the image src with a lab photo. Under each description, paste links to the related papers (replace the # in href). ===== -->
-  <div class="mt-10 space-y-6">
-
-    <article class="card grid overflow-hidden md:grid-cols-[360px_1fr]">
-      <img src="https://placehold.co/720x540/E2E8F0/475569?text=Additive+Manufacturing" alt="Additive manufacturing" class="aspect-[4/3] h-full w-full object-cover">
-      <div class="p-7"><h3 class="flex items-center gap-2 text-xl font-semibold text-navy"><i data-lucide="layers" class="h-5 w-5 text-brand"></i>Additive Manufacturing &amp; 3D Printing</h3>
-        <p class="mt-3 text-sm leading-relaxed">Process parameters, materials and part quality for polymer and metal additive manufacturing. [Edit this description]</p>
-        <p class="mt-3 text-sm"><b class="text-navy">Process Optimization:</b> <a href="#" class="text-brand hover:underline">1</a> · <a href="#" class="text-brand hover:underline">2</a><br><b class="text-navy">Materials:</b> <a href="#" class="text-brand hover:underline">1</a></p></div>
-    </article>
-
-    <article class="card grid overflow-hidden md:grid-cols-[360px_1fr]">
-      <img src="https://placehold.co/720x540/E2E8F0/475569?text=CNC+Tool-Wear+Monitoring" alt="CNC machining and tool-wear monitoring" class="aspect-[4/3] h-full w-full object-cover">
-      <div class="p-7"><h3 class="flex items-center gap-2 text-xl font-semibold text-navy"><i data-lucide="activity" class="h-5 w-5 text-brand"></i>CNC Machining &amp; AI Tool-Wear Monitoring</h3>
-        <p class="mt-3 text-sm leading-relaxed">Sensor signals and machine learning to detect tool wear early and reduce downtime. [Edit this description]</p>
-        <p class="mt-3 text-sm"><b class="text-navy">Machining Mechanics:</b> <a href="#" class="text-brand hover:underline">1</a> · <a href="#" class="text-brand hover:underline">2</a><br><b class="text-navy">Sensing:</b> <a href="#" class="text-brand hover:underline">1</a></p></div>
-    </article>
-
-    <article class="card grid overflow-hidden md:grid-cols-[360px_1fr]">
-      <img src="https://placehold.co/720x540/E2E8F0/475569?text=Digital+Twins" alt="Digital twins and smart manufacturing" class="aspect-[4/3] h-full w-full object-cover">
-      <div class="p-7"><h3 class="flex items-center gap-2 text-xl font-semibold text-navy"><i data-lucide="network" class="h-5 w-5 text-brand"></i>Digital Twins &amp; Smart Manufacturing</h3>
-        <p class="mt-3 text-sm leading-relaxed">Virtual replicas of machines and processes for monitoring, prediction and Industry 4.0 readiness. [Edit this description]</p>
-        <p class="mt-3 text-sm"><b class="text-navy">Digital Twin:</b> <a href="#" class="text-brand hover:underline">1</a> · <a href="#" class="text-brand hover:underline">2</a></p></div>
-    </article>
-
-    <article class="card grid overflow-hidden md:grid-cols-[360px_1fr]">
-      <img src="https://placehold.co/720x540/E2E8F0/475569?text=CAD%2FCAM+Simulation" alt="CAD/CAM simulation" class="aspect-[4/3] h-full w-full object-cover">
-      <div class="p-7"><h3 class="flex items-center gap-2 text-xl font-semibold text-navy"><i data-lucide="ruler" class="h-5 w-5 text-brand"></i>CAD/CAM Simulation &amp; Process Optimization</h3>
-        <p class="mt-3 text-sm leading-relaxed">Toolpath simulation and parameter optimization to improve accuracy, surface finish and cycle time. [Edit this description]</p>
-        <p class="mt-3 text-sm"><b class="text-navy">Simulation:</b> <a href="#" class="text-brand hover:underline">1</a> · <a href="#" class="text-brand hover:underline">2</a></p></div>
-    </article>
-  </div>
-</section>
-
-<!-- ===== FACILITIES: swap images, edit specs. Keep aspect-[4/3] so photos stay the same shape. ===== -->
-<section id="facilities" class="bg-soft"><div class="wrap">
-  <p class="eyebrow">Facilities</p><h2 class="h2">Facilities &amp; Equipment</h2>
-  <div class="mt-10 grid gap-6 md:grid-cols-2 lg:grid-cols-3">
-    <article class="card overflow-hidden"><img src="https://placehold.co/800x600/E2E8F0/475569?text=3-Axis+CNC" alt="3-axis CNC milling setup" class="aspect-[4/3] w-full object-cover" loading="lazy"><div class="p-6"><h3 class="font-semibold text-navy">3-Axis CNC Milling Setup</h3><p class="mt-2 text-sm">[Specs: travel, spindle speed, controller]<br>Used for machining and tool-wear experiments.</p></div></article>
-    <article class="card overflow-hidden"><img src="https://placehold.co/800x600/E2E8F0/475569?text=3D+Printing+Suite" alt="3D printing suite" class="aspect-[4/3] w-full object-cover" loading="lazy"><div class="p-6"><h3 class="font-semibold text-navy">Additive Manufacturing / 3D Printing Suite</h3><p class="mt-2 text-sm">[Specs: printer types, build volume, materials]<br>Used for prototyping and process studies.</p></div></article>
-    <article class="card overflow-hidden"><img src="https://placehold.co/800x600/E2E8F0/475569?text=DAQ+Systems" alt="Sensor data acquisition systems" class="aspect-[4/3] w-full object-cover" loading="lazy"><div class="p-6"><h3 class="font-semibold text-navy">Sensor Data Acquisition (DAQ) Systems</h3><p class="mt-2 text-sm">[Specs: force, vibration, current sensors]<br>Used for monitoring and AI datasets.</p></div></article>
-    <article class="card overflow-hidden"><img src="https://placehold.co/800x600/E2E8F0/475569?text=CAD%2FCAM+Workstations" alt="CAD/CAM workstations" class="aspect-[4/3] w-full object-cover" loading="lazy"><div class="p-6"><h3 class="font-semibold text-navy">CAD/CAM &amp; Simulation Workstations</h3><p class="mt-2 text-sm">Software: Siemens NX, SolidWorks.<br>Used for design, toolpaths and simulation.</p></div></article>
-  </div>
-</div></section>
-</main>
-<footer id="site-footer"></footer>
-</body></html>
+<link rel="stylesheet" href="assets/style.css"></head>
+<body class="bg-white font-sans text-slate-600 antialiased"><header id="site-header"></header><main>
+<section class="wrap"><p class="eyebrow">Research</p><h2 class="h2">Research Areas</h2>
+  <p class="mt-4 max-w-3xl">Manufuture Lab applies mechanical engineering, data and computational methods to modern manufacturing.</p>
+  <div data-render="research" class="mt-10 space-y-6"></div></section>
+<section id="facilities" class="bg-soft"><div class="wrap"><p class="eyebrow">Facilities</p><h2 class="h2">Facilities &amp; Equipment</h2>
+  <div data-render="facilities" class="mt-10 grid gap-6 md:grid-cols-2 lg:grid-cols-3"></div></div></section>
+</main><footer id="site-footer"></footer></body></html>

@@ -1,0 +1,115 @@
+# Pages CMS configuration: defines the edit forms (do not edit unless adding a new field)
+media:
+  input: assets/img
+  output: /assets/img
+content:
+  - name: site
+    label: Lab info, home page & contact
+    type: file
+    path: content/site.json
+    format: json
+    fields:
+      - {name: hero_badge, label: Hero badge, type: string}
+      - {name: hero_title, label: Hero headline (last two words show in blue), type: string}
+      - {name: hero_text, label: Hero sub-headline, type: text}
+      - {name: about, label: About the lab (paragraph 1), type: text}
+      - {name: about2, label: About the lab (paragraph 2), type: text}
+      - {name: pi_name, label: Principal Investigator name, type: string}
+      - {name: pi_title, label: PI short title, type: string}
+      - {name: pi_position, label: PI position (People page), type: string}
+      - {name: pi_bio, label: PI biography, type: text}
+      - {name: pi_photo, label: PI photo, type: image}
+      - {name: education, label: PI education (one line each), type: string, list: true}
+      - {name: email, label: Official email, type: string}
+      - {name: scholar, label: Google Scholar link, type: string}
+      - {name: linkedin, label: LinkedIn link, type: string}
+      - {name: cv, label: CV link (leave empty to hide the button), type: string}
+      - {name: form, label: Google Form link for FYP / internships, type: string}
+      - {name: location, label: Location, type: text}
+      - {name: hours, label: Office hours, type: string}
+  - name: news
+    label: News
+    type: file
+    path: content/news.json
+    format: json
+    list: true
+    fields:
+      - {name: date, label: Date, type: string}
+      - {name: text, label: Announcement, type: text}
+  - name: research
+    label: Research areas
+    type: file
+    path: content/research.json
+    format: json
+    list: true
+    fields:
+      - {name: title, label: Title, type: string}
+      - name: icon
+        label: Icon
+        type: select
+        options:
+          values: [layers, activity, network, ruler, cpu, wrench, flask-conical, box]
+      - {name: image, label: Photo, type: image}
+      - {name: description, label: Description, type: text}
+      - name: links
+        label: Related paper links (optional)
+        type: object
+        list: true
+        fields:
+          - {name: label, label: Button text, type: string}
+          - {name: url, label: Link, type: string}
+  - name: facilities
+    label: Facilities & equipment
+    type: file
+    path: content/facilities.json
+    format: json
+    list: true
+    fields:
+      - {name: title, label: Name, type: string}
+      - {name: image, label: Photo, type: image}
+      - {name: description, label: Specs and use, type: text}
+  - name: students
+    label: People - students & interns
+    type: file
+    path: content/students.json
+    format: json
+    list: true
+    fields:
+      - {name: name, label: Name, type: string}
+      - {name: photo, label: Photo, type: image}
+      - name: role
+        label: Role
+        type: select
+        options:
+          values: [Researcher, FYP Student, Intern]
+      - {name: details, label: Degree and graduation year, type: string}
+      - {name: project, label: Project focus, type: string}
+  - name: alumni
+    label: People - alumni
+    type: file
+    path: content/alumni.json
+    format: json
+    list: true
+    fields:
+      - {name: name, label: Name, type: string}
+      - {name: duration, label: Years in lab, type: string}
+      - {name: position, label: Current position, type: string}
+  - name: publications
+    label: Publications & projects
+    type: file
+    path: content/publications.json
+    format: json
+    list: true
+    fields:
+      - {name: year, label: Year, type: string}
+      - name: type
+        label: Type
+        type: select
+        options:
+          values: [journal, conference, student]
+      - {name: title, label: Title, type: text}
+      - {name: authors, label: Authors, type: string}
+      - {name: venue, label: Journal or conference, type: string}
+      - {name: pdf, label: PDF link (optional), type: string}
+      - {name: doi, label: DOI (e.g. 10.1000/xyz123) (optional), type: string}
+      - {name: bibtex, label: BibTeX (optional), type: text}

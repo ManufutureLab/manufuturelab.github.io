@@ -1,0 +1,6 @@
+[
+  {"title": "Additive Manufacturing & 3D Printing", "icon": "layers", "image": "", "description": "Process parameters, materials and part quality for polymer and metal additive manufacturing. [Edit this description]", "links": []},
+  {"title": "CNC Machining & AI Tool-Wear Monitoring", "icon": "activity", "image": "", "description": "Sensor signals and machine learning to detect tool wear early and reduce downtime. [Edit this description]", "links": []},
+  {"title": "Digital Twins & Smart Manufacturing", "icon": "network", "image": "", "description": "Virtual replicas of machines and processes for monitoring, prediction and Industry 4.0 readiness. [Edit this description]", "links": []},
+  {"title": "CAD/CAM Simulation & Process Optimization", "icon": "ruler", "image": "", "description": "Toolpath simulation and parameter optimization to improve accuracy, surface finish and cycle time. [Edit this description]", "links": []}
+]

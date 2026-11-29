@@ -4,43 +4,18 @@
 <script src="https://cdn.tailwindcss.com/3.4.17"></script>
 <script src="https://cdn.jsdelivr.net/npm/lucide@0.469.0/dist/umd/lucide.min.js"></script>
 <script src="assets/site.js"></script>
-<link rel="stylesheet" href="assets/style.css">
-</head>
-<body class="bg-white font-sans text-slate-600 antialiased">
-<header id="site-header"></header>
-<main class="wrap">
+<link rel="stylesheet" href="assets/style.css"></head>
+<body class="bg-white font-sans text-slate-600 antialiased"><header id="site-header"></header><main class="wrap">
   <p class="eyebrow">People</p><h2 class="h2">Meet the Team</h2>
-
-  <!-- ===== PRINCIPAL INVESTIGATOR: edit title, bio, photo. Links come from assets/site.js ===== -->
   <div class="card mt-10 grid overflow-hidden md:grid-cols-[300px_1fr]">
-    <img src="https://placehold.co/600x600/E2E8F0/475569?text=Photo" alt="Dr. Abbas Hussain" class="aspect-square h-full w-full object-cover">
+    <img data-img="pi_photo" alt="Principal Investigator" class="aspect-square h-full w-full object-cover">
     <div class="p-8"><span class="tag">Principal Investigator</span>
-      <h3 class="mt-3 text-2xl font-bold text-navy">Dr. Abbas Hussain</h3>
-      <p class="mt-1 text-sm font-medium text-brand">[Title, e.g. Assistant Professor, Mechanical Engineering, NUST PNEC]</p>
-      <p class="mt-4 leading-relaxed">[Short academic bio: education, research interests, teaching, awards. 3-4 sentences.]</p>
-      <div class="mt-6 flex flex-wrap gap-3">
-        <a data-lab="scholar" class="btn btn-line"><i data-lucide="graduation-cap" class="h-4 w-4"></i>Google Scholar</a>
-        <a data-lab="linkedin" class="btn btn-line"><i data-lucide="linkedin" class="h-4 w-4"></i>LinkedIn</a>
-        <a data-lab="email" class="btn btn-blue"><i data-lucide="mail" class="h-4 w-4"></i>Email</a></div></div>
+      <h3 data-site="pi_name" class="mt-3 text-2xl font-bold text-navy"></h3><p data-site="pi_position" class="mt-1 text-sm font-medium text-brand"></p>
+      <p data-site="pi_bio" class="mt-4 leading-relaxed"></p>
+      <div class="mt-6 flex flex-wrap gap-3"><a data-href="scholar" class="btn btn-line"><i data-lucide="graduation-cap" class="h-4 w-4"></i>Google Scholar</a><a data-href="linkedin" class="btn btn-line"><i data-lucide="linkedin" class="h-4 w-4"></i>LinkedIn</a><a data-href="email" class="btn btn-blue"><i data-lucide="mail" class="h-4 w-4"></i>Email</a></div></div>
   </div>
-
-  <!-- ===== STUDENTS & INTERNS: copy one <div class="card ..."> to add a person. Role = Researcher / FYP Student / Intern ===== -->
   <h3 class="mt-14 text-xl font-semibold text-navy">Students &amp; Interns</h3>
-  <div class="mt-6 grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
-    <div class="card p-6"><img src="https://placehold.co/200x200/E2E8F0/475569?text=Photo" alt="" class="h-16 w-16 rounded-full object-cover"><h4 class="mt-4 font-semibold text-navy">Student Name</h4><span class="tag">Researcher</span><p class="mt-2 text-sm">B.E. Mechanical Engineering, NUST PNEC, Graduation 2027<br>Project: Tool-wear prediction with machine learning</p></div>
-    <div class="card p-6"><img src="https://placehold.co/200x200/E2E8F0/475569?text=Photo" alt="" class="h-16 w-16 rounded-full object-cover"><h4 class="mt-4 font-semibold text-navy">Student Name</h4><span class="tag">Researcher</span><p class="mt-2 text-sm">B.E. Mechanical Engineering, NUST PNEC, Graduation 2027<br>Project: 3D printing process optimization</p></div>
-    <div class="card p-6"><img src="https://placehold.co/200x200/E2E8F0/475569?text=Photo" alt="" class="h-16 w-16 rounded-full object-cover"><h4 class="mt-4 font-semibold text-navy">Student Name</h4><span class="tag">FYP Student</span><p class="mt-2 text-sm">B.E. Mechanical Engineering, NUST PNEC, Graduation 2027<br>Project: Digital twin of a CNC mill</p></div>
-    <div class="card p-6"><img src="https://placehold.co/200x200/E2E8F0/475569?text=Photo" alt="" class="h-16 w-16 rounded-full object-cover"><h4 class="mt-4 font-semibold text-navy">Student Name</h4><span class="tag">Intern</span><p class="mt-2 text-sm">B.E. Mechanical Engineering, NUST PNEC, Graduation 2028<br>Project: CAD/CAM toolpath simulation</p></div>
-  </div>
-
-  <!-- ===== ALUMNI: add a new <tr> for each person ===== -->
+  <div data-render="students" class="mt-6 grid gap-5 sm:grid-cols-2 lg:grid-cols-4"></div>
   <h3 class="mt-14 text-xl font-semibold text-navy">Alumni</h3>
-  <div class="card mt-6 overflow-x-auto"><table class="w-full text-left text-sm">
-    <thead class="bg-soft text-navy"><tr><th class="p-4">Name</th><th class="p-4">Duration</th><th class="p-4">Current Position</th></tr></thead>
-    <tbody class="divide-y divide-slate-100">
-      <tr><td class="p-4">Alumni Name</td><td class="p-4">2023 to 2025</td><td class="p-4">[Company / University]</td></tr>
-      <tr><td class="p-4">Alumni Name</td><td class="p-4">2022 to 2024</td><td class="p-4">[Company / University]</td></tr>
-    </tbody></table></div>
-</main>
-<footer id="site-footer"></footer>
-</body></html>
+  <div class="card mt-6 overflow-x-auto"><table class="w-full text-left text-sm"><thead class="bg-soft text-navy"><tr><th class="p-4">Name</th><th class="p-4">Duration</th><th class="p-4">Current Position</th></tr></thead><tbody data-render="alumni" class="divide-y divide-slate-100"></tbody></table></div>
+</main><footer id="site-footer"></footer></body></html>

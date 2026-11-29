@@ -4,65 +4,9 @@
 <script src="https://cdn.tailwindcss.com/3.4.17"></script>
 <script src="https://cdn.jsdelivr.net/npm/lucide@0.469.0/dist/umd/lucide.min.js"></script>
 <script src="assets/site.js"></script>
-<link rel="stylesheet" href="assets/style.css">
-</head>
-<body class="bg-white font-sans text-slate-600 antialiased">
-<header id="site-header"></header>
-<main class="wrap">
+<link rel="stylesheet" href="assets/style.css"></head>
+<body class="bg-white font-sans text-slate-600 antialiased"><header id="site-header"></header><main class="wrap">
   <p class="eyebrow">Publications</p><h2 class="h2">Publications &amp; Projects</h2>
-  <div class="mt-8 flex flex-wrap gap-2">
-    <button class="pill active" data-filter="all">All</button><button class="pill" data-filter="journal">Journal</button><button class="pill" data-filter="conference">Conference</button><button class="pill" data-filter="student">Student Projects</button>
-  </div>
-
-  <!-- ===== PUBLICATIONS: the entries below are SAMPLES. Replace with real papers before publishing.
-       To add one: copy a whole <article> block and paste it at the TOP (newest first).
-       data-type = journal | conference | student.  Replace href="#" with the real DOI / PDF link.
-       Paste the BibTeX between <pre class="bib hidden"> and </pre>. Delete a button if there is no link. ===== -->
-  <div class="mt-8 space-y-4">
-
-    <article class="card p-6" data-type="journal">
-      <div class="flex flex-wrap items-center gap-2"><span class="tag">2025</span><span class="text-xs font-semibold uppercase text-slate-400">Journal</span></div>
-      <h3 class="mt-2 font-semibold text-navy">Sample: Machine-Learning-Based Tool Wear Prediction in CNC Milling</h3>
-      <p class="mt-1 text-sm">A. Hussain, Student A, Student B</p><p class="text-sm italic text-slate-500">Journal Name, 12(3), 1-12</p>
-      <div class="mt-3 flex gap-2"><a href="#" class="pill">PDF</a><a href="#" class="pill">DOI</a><button class="pill" data-bib>BIB</button></div>
-      <pre class="bib hidden">@article{hussain2025sample,
-  author  = {Hussain, Abbas and Student A and Student B},
-  title   = {Sample: Machine-Learning-Based Tool Wear Prediction in CNC Milling},
-  journal = {Journal Name}, year = {2025}
-}</pre>
-    </article>
-
-    <article class="card p-6" data-type="journal">
-      <div class="flex flex-wrap items-center gap-2"><span class="tag">2024</span><span class="text-xs font-semibold uppercase text-slate-400">Journal</span></div>
-      <h3 class="mt-2 font-semibold text-navy">Sample: Effect of Process Parameters on Mechanical Properties of 3D-Printed Parts</h3>
-      <p class="mt-1 text-sm">A. Hussain, Student C</p><p class="text-sm italic text-slate-500">Journal Name, 10(2), 1-10</p>
-      <div class="mt-3 flex gap-2"><a href="#" class="pill">PDF</a><a href="#" class="pill">DOI</a><button class="pill" data-bib>BIB</button></div>
-      <pre class="bib hidden">@article{hussain2024sample,
-  author  = {Hussain, Abbas and Student C},
-  title   = {Sample: Effect of Process Parameters on Mechanical Properties of 3D-Printed Parts},
-  journal = {Journal Name}, year = {2024}
-}</pre>
-    </article>
-
-    <article class="card p-6" data-type="conference">
-      <div class="flex flex-wrap items-center gap-2"><span class="tag">2024</span><span class="text-xs font-semibold uppercase text-slate-400">Conference</span></div>
-      <h3 class="mt-2 font-semibold text-navy">Sample: A Digital Twin Framework for Smart Machining</h3>
-      <p class="mt-1 text-sm">A. Hussain, Student D</p><p class="text-sm italic text-slate-500">Conference Name, City, 2024</p>
-      <div class="mt-3 flex gap-2"><a href="#" class="pill">PDF</a><a href="#" class="pill">DOI</a><button class="pill" data-bib>BIB</button></div>
-      <pre class="bib hidden">@inproceedings{hussain2024twin,
-  author = {Hussain, Abbas and Student D},
-  title  = {Sample: A Digital Twin Framework for Smart Machining},
-  booktitle = {Conference Name}, year = {2024}
-}</pre>
-    </article>
-
-    <article class="card p-6" data-type="student">
-      <div class="flex flex-wrap items-center gap-2"><span class="tag">2025</span><span class="text-xs font-semibold uppercase text-slate-400">Student Project</span></div>
-      <h3 class="mt-2 font-semibold text-navy">Sample FYP: Low-Cost DAQ System for Vibration Monitoring</h3>
-      <p class="mt-1 text-sm">Student E, Student F (Supervisor: Dr. Abbas Hussain)</p><p class="text-sm italic text-slate-500">Final Year Project, NUST PNEC</p>
-      <div class="mt-3 flex gap-2"><a href="#" class="pill">PDF</a></div>
-    </article>
-  </div>
-</main>
-<footer id="site-footer"></footer>
-</body></html>
+  <div class="mt-8 flex flex-wrap gap-2"><button class="pill active" data-filter="all">All</button><button class="pill" data-filter="journal">Journal</button><button class="pill" data-filter="conference">Conference</button><button class="pill" data-filter="student">Student Projects</button></div>
+  <div data-render="publications" class="mt-8 space-y-4"></div>
+</main><footer id="site-footer"></footer></body></html>
