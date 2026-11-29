@@ -1,4 +1,10 @@
 [
-  {"date": "Nov 2026", "text": "Manufuture Lab website launched!"},
-  {"date": "[Date]", "text": "[Example: FYP and internship applications are now open.]"}
+  {
+    "date": "June 8",
+    "text": "An idea was born"
+  },
+  {
+    "date": "July 10",
+    "text": "Pre Research training and procurement"
+  }
 ]
