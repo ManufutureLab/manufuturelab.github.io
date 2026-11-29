@@ -1,5 +1,5 @@
 [
-  {"title": "3-Axis CNC Milling Setup", "image": "", "description": "[Specs: travel, spindle speed, controller]. Used for machining and tool-wear experiments."},
+  {"title": "3-Axis CNC Milling Setup", "image": "Screenshot 2026-02-14 233615.png", "description": "[Specs: travel, spindle speed, controller]. Used for machining and tool-wear experiments."},
   {"title": "Additive Manufacturing / 3D Printing Suite", "image": "", "description": "[Specs: printer types, build volume, materials]. Used for prototyping and process studies."},
   {"title": "Sensor Data Acquisition (DAQ) Systems", "image": "", "description": "[Specs: force, vibration, current sensors]. Used for monitoring and AI datasets."},
   {"title": "CAD/CAM & Simulation Workstations", "image": "", "description": "Software: Siemens NX, SolidWorks. Used for design, toolpaths and simulation."}
